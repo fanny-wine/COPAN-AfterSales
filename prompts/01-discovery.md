@@ -1,0 +1,3 @@
+# Prompt 01 — Discovery (sola lettura)
+
+Leggi README, `.github/copilot-instructions.md` e `docs/00-scope-and-guardrails.md`. Identifica gli strumenti effettivamente disponibili (PAC CLI, eventuali MCP/P.R.I.S.M.A.). Esegui soltanto controlli read-only di autenticazione, ambiente, solution, app Customer Service e Field Service, tabelle Case/Customer Asset/Work Order, conversione Case-to-WO, Schedule Board, ruoli e componenti già esistenti. Non creare o modificare nulla. Produci un piano ordinato con comandi realmente supportati, componenti riutilizzabili, gap, rischio, stima e checkpoint di approvazione. Chiedimi di confermare environment e solution prima di procedere.
